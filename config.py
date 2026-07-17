@@ -1,6 +1,5 @@
 import os
-from dotenv import load_dotenv
-
+DB_PATH = os.getenv("DB_PATH", "bot_data.db")
 load_dotenv()
 
 BOT_TOKEN = os.getenv("8629055235:AAHjSvIIX2OI79DAwL3IJQ-KAdZLUKRLrQE")
