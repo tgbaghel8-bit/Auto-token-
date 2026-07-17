@@ -3,8 +3,8 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-BOT_TOKEN = os.getenv("BOT_TOKEN")
-FIREBASE_URL = os.getenv("FIREBASE_URL").rstrip("/")
+BOT_TOKEN = os.getenv("8629055235:AAHjSvIIX2OI79DAwL3IJQ-KAdZLUKRLrQE")
+FIREBASE_URL = os.getenv("https://vdgsh-623ed-default-rtdb.firebaseio.com").rstrip("/")
 ADMIN_USER_IDS = [
     int(uid.strip()) for uid in os.getenv("ADMIN_USER_IDS", "").split(",") if uid.strip()
 ]
